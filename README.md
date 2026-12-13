@@ -41,6 +41,10 @@ At k=2 this query has recall 0.5 and reciprocal rank 0.5. At k=3 recall reaches 
 
 For development run `python -m pip install pytest` and `python -m pytest -q`.
 
+## Engineering Guide
+
+[Catch a chunking regression that Recall@3 and MRR miss](docs/guides/rag-chunking-eval-ci-gates.md) · [Run the example](https://gist.github.com/rxlee123/ef1b7b21bccb4a49c3aac871a2c43433)
+
 ## Related tools
 
 Other MIT cores:
