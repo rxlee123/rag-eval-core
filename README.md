@@ -56,7 +56,7 @@ Try the same checks in your browser with the free [RAG Recall@k, MRR & nDCG@k Ev
 The packaged stdio server [`rag-eval-mcp-server`](https://github.com/rxlee123/rag-eval-mcp-server) is published in the [Official MCP Registry](https://registry.modelcontextprotocol.io/) as `io.github.rxlee123/rag-eval-mcp-server` and to GitHub Container Registry, so any MCP client can start it with:
 
 ```sh
-docker run -i --rm ghcr.io/rxlee123/rag-eval-mcp-server:1.0.2
+docker run -i --rm ghcr.io/rxlee123/rag-eval-mcp-server:1.0.3
 ```
 
 Point Claude Desktop, Cursor or another MCP client at that command, or copy the `mcpServers` snippet from the [servers section](https://rxlee123.github.io/#servers) of the storefront. Free tool coverage is the same as this core; the Pro kit adds the reporting layer.
