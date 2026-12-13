@@ -37,3 +37,14 @@ At k=2 this query has recall 0.5 and reciprocal rank 0.5. At k=3 recall reaches 
 [Get the RAG & Chunking Eval Pro Kit](https://rxlee3.gumroad.com/l/svysul) for a one-time purchase. Core is independently usable under MIT. Both editions were created with AI assistance by RannyX.
 
 For development run `python -m pip install pytest` and `python -m pytest -q`.
+
+## Related tools
+
+Other MIT cores:
+
+- [agent-eval-core](https://github.com/rxlee123/agent-eval-core)
+- [llm-cost-core](https://github.com/rxlee123/llm-cost-core)
+- [mcp-guard-core](https://github.com/rxlee123/mcp-guard-core)
+- [mcp-server-starter-core](https://github.com/rxlee123/mcp-server-starter-core)
+
+[Compare all five kits](https://rxlee123.github.io/) or [buy the Complete 5-in-1 Suite Bundle for $39](https://rxlee3.gumroad.com/l/qklfjg).
