@@ -1,0 +1,10 @@
+{"id": "q01", "query": "What is the cache expiry rule?", "relevant": ["cache-expiry"], "evidence": {"cache-expiry": "expire keys after 60 seconds"}}
+{"id": "q02", "query": "What is the cache eviction rule?", "relevant": ["cache-eviction"], "evidence": {"cache-eviction": "discard least recently used entries"}}
+{"id": "q03", "query": "What is the cache capacity rule?", "relevant": ["cache-capacity"], "evidence": {"cache-capacity": "allocate 256 megabytes per shard"}}
+{"id": "q04", "query": "What is the cache refresh rule?", "relevant": ["cache-refresh"], "evidence": {"cache-refresh": "rebuild stale entries asynchronously"}}
+{"id": "q05", "query": "What is the cache replication rule?", "relevant": ["cache-replication"], "evidence": {"cache-replication": "copy hot entries to two peers"}}
+{"id": "q06", "query": "What is the queue expiry rule?", "relevant": ["queue-expiry"], "evidence": {"queue-expiry": "remove idle jobs after one hour"}}
+{"id": "q07", "query": "What is the queue delivery rule?", "relevant": ["queue-delivery"], "evidence": {"queue-delivery": "acknowledge only after durable writes"}}
+{"id": "q08", "query": "What is the queue capacity rule?", "relevant": ["queue-capacity"], "evidence": {"queue-capacity": "buffer up to 500 jobs"}}
+{"id": "q09", "query": "What is the queue retry rule?", "relevant": ["queue-retry"], "evidence": {"queue-retry": "double the delay after each failure"}}
+{"id": "q10", "query": "What is the queue ordering rule?", "relevant": ["queue-ordering"], "evidence": {"queue-ordering": "preserve insertion order within a partition"}}

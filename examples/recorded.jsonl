@@ -1,0 +1,10 @@
+{"id": "q01", "results": []}
+{"id": "q02", "results": ["cache-capacity", "cache-eviction"]}
+{"id": "q03", "results": ["cache-refresh", "cache-replication", "cache-capacity"]}
+{"id": "q04", "results": ["cache-replication", "queue-expiry", "queue-delivery", "cache-refresh"]}
+{"id": "q05", "results": ["cache-replication"]}
+{"id": "q06", "results": ["queue-delivery", "queue-expiry"]}
+{"id": "q07", "results": ["queue-capacity", "queue-retry", "queue-delivery"]}
+{"id": "q08", "results": ["queue-retry", "queue-ordering", "index-refresh"]}
+{"id": "q09", "results": ["queue-retry"]}
+{"id": "q10", "results": ["index-refresh", "queue-ordering"]}
