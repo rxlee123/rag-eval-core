@@ -1,5 +1,7 @@
 # rag-eval-core
 
+[![CI](https://github.com/rxlee123/rag-eval-core/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rxlee123/rag-eval-core/actions/workflows/ci.yml)
+
 Measure Recall@k and MRR@k on recorded search results. Runs locally on Python 3.10+ with zero runtime dependencies.
 
 > **GitHub Action (CI)** · `uses: rxlee123/rag-eval-action@v1`<br>
