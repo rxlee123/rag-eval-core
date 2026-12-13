@@ -2,6 +2,9 @@
 
 Measure Recall@k and MRR@k on recorded search results. Runs locally on Python 3.10+ with zero runtime dependencies.
 
+> **GitHub Action (CI)** · `uses: rxlee123/rag-eval-action@v1`<br>
+> [Copy the workflow for ranked results](https://github.com/rxlee123/rag-eval-action) · [RAG Eval Pro Kit · $19](https://rxlee3.gumroad.com/l/svysul)
+
 ```sh
 python -m pip install .
 rag-eval-core examples/gold.jsonl examples/recorded.jsonl -k 5
