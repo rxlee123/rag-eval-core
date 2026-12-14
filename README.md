@@ -57,6 +57,8 @@ For a local report on duplicate chunks and Markdown fence splits, run [`rag_chun
 
 Estimate index size and monthly embedding costs with [`rag_vector_cost_calc.py`](https://gist.github.com/rxlee123/7abc44ce4a52ed87ae1f016e9a4d05f7).
 
+Compare scenarios in your browser with the [RAG Embedding & Index Cost Calculator](https://rxlee123.github.io/tools/rag-embedding-index-cost-calculator.html).
+
 ## Run it as an MCP server
 
 The packaged stdio server [`rag-eval-mcp-server`](https://github.com/rxlee123/rag-eval-mcp-server) is published in the [Official MCP Registry](https://registry.modelcontextprotocol.io/) as `io.github.rxlee123/rag-eval-mcp-server` and to GitHub Container Registry, so any MCP client can start it with:
