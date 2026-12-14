@@ -55,6 +55,8 @@ Before you reindex, use the free [RAG Chunking Visualizer](https://rxlee123.gith
 
 For a local report on duplicate chunks and Markdown fence splits, run [`rag_chunk_audit.py`](https://gist.github.com/rxlee123/2aab5d272cfcfad0874947cb269df134) with `notes.md --json`.
 
+Estimate index size and monthly embedding costs with [`rag_vector_cost_calc.py`](https://gist.github.com/rxlee123/7abc44ce4a52ed87ae1f016e9a4d05f7).
+
 ## Run it as an MCP server
 
 The packaged stdio server [`rag-eval-mcp-server`](https://github.com/rxlee123/rag-eval-mcp-server) is published in the [Official MCP Registry](https://registry.modelcontextprotocol.io/) as `io.github.rxlee123/rag-eval-mcp-server` and to GitHub Container Registry, so any MCP client can start it with:
