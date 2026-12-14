@@ -11,6 +11,11 @@ license = "MIT"
 requires-python = ">=3.10"
 dependencies = []
 
+[project.urls]
+Homepage = "https://github.com/rxlee123/rag-eval-core"
+Repository = "https://github.com/rxlee123/rag-eval-core"
+Documentation = "https://rxlee123.github.io/"
+
 [project.scripts]
 rag-eval-core = "rag_eval_core.cli:main"
 
