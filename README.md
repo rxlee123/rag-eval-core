@@ -51,6 +51,8 @@ For development run `python -m pip install pytest` and `python -m pytest -q`.
 
 Try the same checks in your browser with the free [RAG Recall@k, MRR & nDCG@k Evaluator](https://rxlee123.github.io/tools/rag-eval-sandbox.html) page — no install, no upload, no account. It loads a local fixture you can edit and copies a ready-to-paste CI gate when you are done.
 
+Before you reindex, use the free [RAG Chunking Visualizer](https://rxlee123.github.io/tools/rag-chunk-visualizer.html) to compare how four chunking strategies split the same document.
+
 ## Run it as an MCP server
 
 The packaged stdio server [`rag-eval-mcp-server`](https://github.com/rxlee123/rag-eval-mcp-server) is published in the [Official MCP Registry](https://registry.modelcontextprotocol.io/) as `io.github.rxlee123/rag-eval-mcp-server` and to GitHub Container Registry, so any MCP client can start it with:
